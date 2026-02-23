@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universe Knowledge AI | 2026 Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: radial-gradient(circle at 50% 50%, #111827 0%, #000000 100%);
+            color: #e5e7eb;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .ai-gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #a78bfa, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .pulse-border:focus-within {
+            box-shadow: 0 0 15px rgba(96, 165, 250, 0.3);
+            border-color: #60a5fa;
+        }
+    </style>
+</head>
+<body class="h-screen flex">
+
+    <aside class="w-72 glass flex flex-col border-r border-white/10 hidden lg:flex">
+        <div class="p-6 border-b border-white/5">
+            <h2 class="text-xl font-bold ai-gradient-text">Universe Knowledge</h2>
+            <p class="text-[10px] text-gray-400 tracking-widest uppercase mt-1">AI Assistant v2.0</p>
+        </div>
+
+        <nav class="flex-1 overflow-y-auto p-4 space-y-4">
+            <div>
+                <span class="text-[10px] font-bold text-gray-500 uppercase px-2">Saved Chats (Memory)</span>
+                <div class="mt-2 space-y-1">
+                    <button class="w-full text-left p-3 hover:bg-white/5 rounded-xl transition text-sm flex items-center gap-2">
+                        <i data-lucide="message-square" class="w-4 h-4 text-blue-400"></i> Advance Marketing Strategy
+                    </button>
+                    <button class="w-full text-left p-3 hover:bg-white/5 rounded-xl transition text-sm flex items-center gap-2">
+                        <i data-lucide="code" class="w-4 h-4 text-yellow-400"></i> Python Data Analysis
+                    </button>
+                    <button class="w-full text-left p-3 hover:bg-white/5 rounded-xl transition text-sm flex items-center gap-2">
+                        <i data-lucide="video" class="w-4 h-4 text-pink-400"></i> Realistic Video Prompt
+                    </button>
+                </div>
+            </div>
+
+            <div class="pt-4 border-t border-white/5">
+                <span class="text-[10px] font-bold text-gray-500 uppercase px-2">Education Hub</span>
+                <div class="mt-2 grid grid-cols-2 gap-2">
+                    <button class="p-2 bg-blue-500/10 rounded-lg text-xs hover:bg-blue-500/20 transition">Mathematics</button>
+                    <button class="p-2 bg-purple-500/10 rounded-lg text-xs hover:bg-purple-500/20 transition">Science</button>
+                    <button class="p-2 bg-green-500/10 rounded-lg text-xs hover:bg-green-500/20 transition">History</button>
+                    <button class="p-2 bg-orange-500/10 rounded-lg text-xs hover:bg-orange-500/20 transition">Business</button>
+                </div>
+            </div>
+        </nav>
+
+        <div class="p-4 border-t border-white/10 bg-black/20">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-blue-600 to-purple-600 flex items-center justify-center font-bold">U</div>
+                <div>
+                    <p class="text-sm font-semibold">User Mode</p>
+                    <p class="text-[10px] text-green-400">Unlimited Access</p>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="flex-1 flex flex-col overflow-hidden relative">
+        
+        <header class="h-16 flex items-center justify-between px-8 border-b border-white/5">
+            <div class="flex items-center gap-4">
+                <i data-lucide="languages" class="w-5 h-5 text-blue-400"></i>
+                <select class="bg-transparent text-sm outline-none cursor-pointer">
+                    <option class="bg-gray-900">Auto-Detect Language</option>
+                    <option class="bg-gray-900">Urdu (اردو)</option>
+                    <option class="bg-gray-900">English</option>
+                    <option class="bg-gray-900">Hindi (हिंदी)</option>
+                </select>
+            </div>
+            
+            <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2">
+                    <span class="text-xs text-gray-400 italic font-light tracking-wide">Friendly Interaction Mode</span>
+                    <div class="w-2 h-2 bg-green-500 rounded-full"></div>
+                </div>
+                <button title="Save Memory" class="hover:text-blue-400 transition"><i data-lucide="save" class="w-5 h-5"></i></button>
+            </div>
+        </header>
+
+        <div class="flex-1 overflow-y-auto p-6 md:px-20 space-y-8">
+            <div class="flex gap-6 max-w-4xl group">
+                <div class="w-12 h-12 rounded-2xl bg-blue-600/20 border border-blue-500/30 flex items-center justify-center flex-shrink-0 animate-pulse">
+                    <i data-lucide="sparkles" class="text-blue-400"></i>
+                </div>
+                <div class="space-y-4">
+                    <div class="p-6 glass rounded-3xl rounded-tl-none leading-relaxed text-gray-200">
+                        Assalam-o-Alaikum! Main <strong>Universe Knowledge AI</strong> hoon.
+                        <br><br>
+                        Main aapki study mein madad kar sakta hoon, coding kar sakta hoon, aur bilkul realistic images aur videos bhi generate kar sakta hoon. Aap mujhse kisi bhi language mein baat kar sakte hain ya voice message bhej sakte hain.
+                    </div>
+                    <div class="flex gap-4">
+                        <button class="text-xs flex items-center gap-1 text-gray-500 hover:text-white transition"><i data-lucide="copy" class="w-3 h-3"></i> Copy</button>
+                        <button class="text-xs flex items-center gap-1 text-gray-500 hover:text-white transition"><i data-lucide="play-circle" class="w-3 h-3"></i> Listen</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="p-6 md:px-20 border-t border-white/5 bg-black/30 backdrop-blur-md">
+            <div class="max-w-4xl mx-auto space-y-4">
+                
+                <div class="flex flex-wrap gap-2">
+                    <button class="px-4 py-1.5 glass rounded-full text-xs flex items-center gap-2 hover:bg-blue-500/20 transition">
+                        <i data-lucide="image" class="w-3 h-3 text-pink-500"></i> Real Photo
+                    </button>
+                    <button class="px-4 py-1.5 glass rounded-full text-xs flex items-center gap-2 hover:bg-blue-500/20 transition">
+                        <i data-lucide="film" class="w-3 h-3 text-red-500"></i> Real Video
+                    </button>
+                    <button class="px-4 py-1.5 glass rounded-full text-xs flex items-center gap-2 hover:bg-blue-500/20 transition">
+                        <i data-lucide="terminal" class="w-3 h-3 text-yellow-500"></i> Code Solution
+                    </button>
+                    <button class="px-4 py-1.5 glass rounded-full text-xs flex items-center gap-2 hover:bg-blue-500/20 transition">
+                        <i data-lucide="trending-up" class="w-3 h-3 text-green-500"></i> Marketing Idea
+                    </button>
+                </div>
+
+                <div class="relative flex flex-col gap-2">
+                    <div class="glass rounded-2xl p-2 flex items-end gap-2 pulse-border border-white/10 transition-all duration-300">
+                        <button title="Upload File" class="p-3 hover:bg-white/5 rounded-xl transition text-gray-400 hover:text-white">
+                            <i data-lucide="paperclip"></i>
+                        </button>
+                        
+                        <textarea 
+                            rows="1" 
+                            id="user-input"
+                            placeholder="Ask me in any language... (Physics, Marketing, Coding, or Media)" 
+                            class="flex-1 bg-transparent border-none focus:ring-0 p-3 text-sm resize-none"
+                        ></textarea>
+
+                        <div class="flex items-center gap-1 mb-1 pr-2">
+                            <button title="Voice Input" class="p-3 bg-red-500/10 hover:bg-red-500/20 rounded-xl transition text-red-400 group">
+                                <i data-lucide="mic" class="group-active:scale-125 transition"></i>
+                            </button>
+                            <button class="p-3 bg-blue-600 hover:bg-blue-700 rounded-xl transition shadow-lg shadow-blue-500/20">
+                                <i data-lucide="send-horizontal"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <p class="text-[10px] text-center text-gray-500">
+                    Universe Knowledge AI: Expert in All Subjects & Realistic Media Generation. All chats are saved in memory.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Textarea auto-resize
+        const tx = document.getElementById('user-input');
+        tx.addEventListener("input", function() {
+            this.style.height = "auto";
+            this.style.height = (this.scrollHeight) + "px";
+        }, false);
+    </script>
+</body>
+</html>
